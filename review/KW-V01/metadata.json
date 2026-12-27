@@ -6,38 +6,17 @@
   "reviewStatus": "In review"
  },
  "version": {
-  "id": "v4",
-  "label": "character B, 27 Dec",
-  "note": "Current revision: character B moves his head and body and has a new mouth. Only his four parts are shown. The film has not been rendered yet, so the shop owner and the website scenes are missing. The sound is the finished sound track.",
-  "added": "2026-12-27T12:30:25.502Z",
+  "id": "v5",
+  "label": "all scenes, 27 Dec",
+  "note": "Current revision with every scene. Character B moves his head and body and has a new mouth. This is a preview made of stills (720 x 1280), not the final render.",
+  "added": "2026-12-27T17:00:18.224Z",
   "isCurrent": true,
-  "notReviewedFrames": [
-   [
-    0,
-    375
-   ],
-   [
-    467,
-    565
-   ],
-   [
-    735,
-    735
-   ],
-   [
-    813,
-    1095
-   ],
-   [
-    1241,
-    1468
-   ]
-  ]
+  "notReviewedFrames": []
  },
- "videoUrl": "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v4/video.mp4",
- "audioUrl": "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v4/audio.mp3",
- "audioM4aUrl": "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v4/audio.m4a",
- "waveformUrl": "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v4/waveform.png",
+ "videoUrl": "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/video.mp4",
+ "audioUrl": "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/audio.mp3",
+ "audioM4aUrl": "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/audio.m4a",
+ "waveformUrl": "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/waveform.png",
  "resolution": {
   "width": 720,
   "height": 1280
@@ -50,40 +29,101 @@
  "externalReviewUrl": "https://kristian1414.github.io/kwebworks-review/review/KW-V01/external/",
  "framesPageUrl": "https://kristian1414.github.io/kwebworks-review/review/KW-V01/external/frames/",
  "frameIndexUrl": "https://kristian1414.github.io/kwebworks-review/review/KW-V01/frames.json",
- "frameUrlPattern": "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v4/frame-{frame, 6 digits}.jpg",
+ "frameUrlPattern": "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/frame-{frame, 6 digits}.jpg",
  "dialogueUrl": "https://kristian1414.github.io/kwebworks-review/review/KW-V01/dialogue.json",
  "contactSheetIndexUrl": "https://kristian1414.github.io/kwebworks-review/review/KW-V01/contact-sheets.json",
  "contactSheetUrls": [
-  "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v4/sheet-overview-01.jpg",
-  "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v4/sheet-overview-02.jpg",
-  "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v4/sheet-line-d04-01.jpg",
-  "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v4/sheet-line-d04-02.jpg",
-  "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v4/sheet-line-d04-03.jpg",
-  "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v4/sheet-line-d04-04.jpg",
-  "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v4/sheet-line-d04-05.jpg",
-  "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v4/sheet-line-d04-06.jpg",
-  "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v4/sheet-line-d06-01.jpg",
-  "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v4/sheet-line-d06-02.jpg",
-  "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v4/sheet-line-d06-03.jpg",
-  "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v4/sheet-line-d06-04.jpg",
-  "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v4/sheet-line-d06-05.jpg",
-  "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v4/sheet-line-d06-06.jpg",
-  "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v4/sheet-line-d06-07.jpg",
-  "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v4/sheet-line-d06-08.jpg",
-  "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v4/sheet-line-d06-09.jpg",
-  "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v4/sheet-line-d06-10.jpg",
-  "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v4/sheet-line-d07-01.jpg",
-  "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v4/sheet-line-d07-02.jpg",
-  "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v4/sheet-line-d07-03.jpg",
-  "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v4/sheet-line-d07-04.jpg",
-  "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v4/sheet-line-d11-01.jpg",
-  "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v4/sheet-line-d11-02.jpg",
-  "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v4/sheet-line-d11-03.jpg",
-  "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v4/sheet-line-d11-04.jpg",
-  "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v4/sheet-line-d11-05.jpg",
-  "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v4/sheet-line-d11-06.jpg",
-  "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v4/sheet-line-d11-07.jpg",
-  "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v4/sheet-line-d11-08.jpg"
+  "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-overview-01.jpg",
+  "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-overview-02.jpg",
+  "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-overview-03.jpg",
+  "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-overview-04.jpg",
+  "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-overview-05.jpg",
+  "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d01-01.jpg",
+  "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d01-02.jpg",
+  "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d01-03.jpg",
+  "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d01-04.jpg",
+  "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d01-05.jpg",
+  "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d01-06.jpg",
+  "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d01-07.jpg",
+  "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d01-08.jpg",
+  "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d01-09.jpg",
+  "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d01-10.jpg",
+  "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d01-11.jpg",
+  "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d01-12.jpg",
+  "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d02-01.jpg",
+  "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d02-02.jpg",
+  "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d02-03.jpg",
+  "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d02-04.jpg",
+  "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d02-05.jpg",
+  "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d02-06.jpg",
+  "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d02-07.jpg",
+  "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d02-08.jpg",
+  "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d02-09.jpg",
+  "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d03-01.jpg",
+  "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d03-02.jpg",
+  "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d03-03.jpg",
+  "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d03-04.jpg",
+  "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d03-05.jpg",
+  "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d03-06.jpg",
+  "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d03-07.jpg",
+  "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d04-01.jpg",
+  "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d04-02.jpg",
+  "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d04-03.jpg",
+  "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d04-04.jpg",
+  "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d04-05.jpg",
+  "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d04-06.jpg",
+  "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d05-01.jpg",
+  "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d05-02.jpg",
+  "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d05-03.jpg",
+  "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d05-04.jpg",
+  "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d05-05.jpg",
+  "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d05-06.jpg",
+  "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d05-07.jpg",
+  "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d06-01.jpg",
+  "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d06-02.jpg",
+  "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d06-03.jpg",
+  "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d06-04.jpg",
+  "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d06-05.jpg",
+  "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d06-06.jpg",
+  "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d06-07.jpg",
+  "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d06-08.jpg",
+  "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d06-09.jpg",
+  "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d06-10.jpg",
+  "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d07-01.jpg",
+  "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d07-02.jpg",
+  "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d07-03.jpg",
+  "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d07-04.jpg",
+  "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d08-01.jpg",
+  "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d08-02.jpg",
+  "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d08-03.jpg",
+  "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d08-04.jpg",
+  "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d09-01.jpg",
+  "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d09-02.jpg",
+  "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d09-03.jpg",
+  "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d09-04.jpg",
+  "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d09-05.jpg",
+  "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d10-01.jpg",
+  "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d10-02.jpg",
+  "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d10-03.jpg",
+  "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d10-04.jpg",
+  "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d10-05.jpg",
+  "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d10-06.jpg",
+  "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d10-07.jpg",
+  "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d11-01.jpg",
+  "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d11-02.jpg",
+  "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d11-03.jpg",
+  "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d11-04.jpg",
+  "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d11-05.jpg",
+  "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d11-06.jpg",
+  "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d11-07.jpg",
+  "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d11-08.jpg",
+  "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d12-01.jpg",
+  "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d12-02.jpg",
+  "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d12-03.jpg",
+  "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d12-04.jpg",
+  "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d13-01.jpg",
+  "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d13-02.jpg",
+  "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d13-03.jpg"
  ],
  "dialogue": [
   {
@@ -95,7 +135,7 @@
    "firstFrame": 34,
    "lastFrame": 173,
    "onScreen": false,
-   "picturesInThisReview": false,
+   "picturesInThisReview": true,
    "words": [
     {
      "word": "Hi!",
@@ -163,9 +203,22 @@
      "frame": 157
     }
    ],
-   "audioUrl": "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v4/line-d01.mp3",
-   "contactSheetUrls": [],
-   "packageUrl": null
+   "audioUrl": "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/line-d01.mp3",
+   "contactSheetUrls": [
+    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d01-01.jpg",
+    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d01-02.jpg",
+    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d01-03.jpg",
+    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d01-04.jpg",
+    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d01-05.jpg",
+    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d01-06.jpg",
+    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d01-07.jpg",
+    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d01-08.jpg",
+    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d01-09.jpg",
+    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d01-10.jpg",
+    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d01-11.jpg",
+    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d01-12.jpg"
+   ],
+   "packageUrl": "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/line-d01.zip"
   },
   {
    "id": "d02",
@@ -176,7 +229,7 @@
    "firstFrame": 181,
    "lastFrame": 278,
    "onScreen": true,
-   "picturesInThisReview": false,
+   "picturesInThisReview": true,
    "words": [
     {
      "word": "Not",
@@ -224,9 +277,19 @@
      "frame": 261
     }
    ],
-   "audioUrl": "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v4/line-d02.mp3",
-   "contactSheetUrls": [],
-   "packageUrl": null
+   "audioUrl": "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/line-d02.mp3",
+   "contactSheetUrls": [
+    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d02-01.jpg",
+    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d02-02.jpg",
+    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d02-03.jpg",
+    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d02-04.jpg",
+    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d02-05.jpg",
+    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d02-06.jpg",
+    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d02-07.jpg",
+    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d02-08.jpg",
+    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d02-09.jpg"
+   ],
+   "packageUrl": "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/line-d02.zip"
   },
   {
    "id": "d03",
@@ -237,7 +300,7 @@
    "firstFrame": 286,
    "lastFrame": 367,
    "onScreen": true,
-   "picturesInThisReview": false,
+   "picturesInThisReview": true,
    "words": [
     {
      "word": "I",
@@ -275,9 +338,17 @@
      "frame": 343
     }
    ],
-   "audioUrl": "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v4/line-d03.mp3",
-   "contactSheetUrls": [],
-   "packageUrl": null
+   "audioUrl": "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/line-d03.mp3",
+   "contactSheetUrls": [
+    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d03-01.jpg",
+    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d03-02.jpg",
+    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d03-03.jpg",
+    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d03-04.jpg",
+    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d03-05.jpg",
+    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d03-06.jpg",
+    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d03-07.jpg"
+   ],
+   "packageUrl": "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/line-d03.zip"
   },
   {
    "id": "d04",
@@ -331,16 +402,16 @@
      "frame": 451
     }
    ],
-   "audioUrl": "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v4/line-d04.mp3",
+   "audioUrl": "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/line-d04.mp3",
    "contactSheetUrls": [
-    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v4/sheet-line-d04-01.jpg",
-    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v4/sheet-line-d04-02.jpg",
-    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v4/sheet-line-d04-03.jpg",
-    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v4/sheet-line-d04-04.jpg",
-    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v4/sheet-line-d04-05.jpg",
-    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v4/sheet-line-d04-06.jpg"
+    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d04-01.jpg",
+    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d04-02.jpg",
+    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d04-03.jpg",
+    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d04-04.jpg",
+    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d04-05.jpg",
+    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d04-06.jpg"
    ],
-   "packageUrl": "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v4/line-d04.zip"
+   "packageUrl": "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/line-d04.zip"
   },
   {
    "id": "d05",
@@ -351,7 +422,7 @@
    "firstFrame": 487,
    "lastFrame": 562,
    "onScreen": true,
-   "picturesInThisReview": false,
+   "picturesInThisReview": true,
    "words": [
     {
      "word": "I",
@@ -399,9 +470,17 @@
      "frame": 544
     }
    ],
-   "audioUrl": "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v4/line-d05.mp3",
-   "contactSheetUrls": [],
-   "packageUrl": null
+   "audioUrl": "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/line-d05.mp3",
+   "contactSheetUrls": [
+    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d05-01.jpg",
+    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d05-02.jpg",
+    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d05-03.jpg",
+    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d05-04.jpg",
+    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d05-05.jpg",
+    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d05-06.jpg",
+    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d05-07.jpg"
+   ],
+   "packageUrl": "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/line-d05.zip"
   },
   {
    "id": "d06",
@@ -490,20 +569,20 @@
      "frame": 676
     }
    ],
-   "audioUrl": "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v4/line-d06.mp3",
+   "audioUrl": "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/line-d06.mp3",
    "contactSheetUrls": [
-    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v4/sheet-line-d06-01.jpg",
-    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v4/sheet-line-d06-02.jpg",
-    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v4/sheet-line-d06-03.jpg",
-    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v4/sheet-line-d06-04.jpg",
-    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v4/sheet-line-d06-05.jpg",
-    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v4/sheet-line-d06-06.jpg",
-    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v4/sheet-line-d06-07.jpg",
-    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v4/sheet-line-d06-08.jpg",
-    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v4/sheet-line-d06-09.jpg",
-    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v4/sheet-line-d06-10.jpg"
+    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d06-01.jpg",
+    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d06-02.jpg",
+    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d06-03.jpg",
+    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d06-04.jpg",
+    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d06-05.jpg",
+    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d06-06.jpg",
+    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d06-07.jpg",
+    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d06-08.jpg",
+    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d06-09.jpg",
+    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d06-10.jpg"
    ],
-   "packageUrl": "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v4/line-d06.zip"
+   "packageUrl": "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/line-d06.zip"
   },
   {
    "id": "d07",
@@ -537,14 +616,14 @@
      "frame": 786
     }
    ],
-   "audioUrl": "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v4/line-d07.mp3",
+   "audioUrl": "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/line-d07.mp3",
    "contactSheetUrls": [
-    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v4/sheet-line-d07-01.jpg",
-    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v4/sheet-line-d07-02.jpg",
-    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v4/sheet-line-d07-03.jpg",
-    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v4/sheet-line-d07-04.jpg"
+    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d07-01.jpg",
+    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d07-02.jpg",
+    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d07-03.jpg",
+    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d07-04.jpg"
    ],
-   "packageUrl": "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v4/line-d07.zip"
+   "packageUrl": "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/line-d07.zip"
   },
   {
    "id": "d08",
@@ -555,7 +634,7 @@
    "firstFrame": 855,
    "lastFrame": 897,
    "onScreen": false,
-   "picturesInThisReview": false,
+   "picturesInThisReview": true,
    "words": [
     {
      "word": "Then,",
@@ -578,9 +657,14 @@
      "frame": 891
     }
    ],
-   "audioUrl": "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v4/line-d08.mp3",
-   "contactSheetUrls": [],
-   "packageUrl": null
+   "audioUrl": "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/line-d08.mp3",
+   "contactSheetUrls": [
+    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d08-01.jpg",
+    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d08-02.jpg",
+    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d08-03.jpg",
+    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d08-04.jpg"
+   ],
+   "packageUrl": "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/line-d08.zip"
   },
   {
    "id": "d09",
@@ -591,7 +675,7 @@
    "firstFrame": 915,
    "lastFrame": 972,
    "onScreen": false,
-   "picturesInThisReview": false,
+   "picturesInThisReview": true,
    "words": [
     {
      "word": "And",
@@ -629,9 +713,15 @@
      "frame": 962
     }
    ],
-   "audioUrl": "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v4/line-d09.mp3",
-   "contactSheetUrls": [],
-   "packageUrl": null
+   "audioUrl": "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/line-d09.mp3",
+   "contactSheetUrls": [
+    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d09-01.jpg",
+    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d09-02.jpg",
+    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d09-03.jpg",
+    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d09-04.jpg",
+    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d09-05.jpg"
+   ],
+   "packageUrl": "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/line-d09.zip"
   },
   {
    "id": "d10",
@@ -642,7 +732,7 @@
    "firstFrame": 1009,
    "lastFrame": 1085,
    "onScreen": true,
-   "picturesInThisReview": false,
+   "picturesInThisReview": true,
    "words": [
     {
      "word": "Yes,",
@@ -685,9 +775,17 @@
      "frame": 1072
     }
    ],
-   "audioUrl": "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v4/line-d10.mp3",
-   "contactSheetUrls": [],
-   "packageUrl": null
+   "audioUrl": "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/line-d10.mp3",
+   "contactSheetUrls": [
+    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d10-01.jpg",
+    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d10-02.jpg",
+    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d10-03.jpg",
+    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d10-04.jpg",
+    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d10-05.jpg",
+    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d10-06.jpg",
+    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d10-07.jpg"
+   ],
+   "packageUrl": "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/line-d10.zip"
   },
   {
    "id": "d11",
@@ -751,18 +849,18 @@
      "frame": 1193
     }
    ],
-   "audioUrl": "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v4/line-d11.mp3",
+   "audioUrl": "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/line-d11.mp3",
    "contactSheetUrls": [
-    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v4/sheet-line-d11-01.jpg",
-    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v4/sheet-line-d11-02.jpg",
-    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v4/sheet-line-d11-03.jpg",
-    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v4/sheet-line-d11-04.jpg",
-    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v4/sheet-line-d11-05.jpg",
-    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v4/sheet-line-d11-06.jpg",
-    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v4/sheet-line-d11-07.jpg",
-    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v4/sheet-line-d11-08.jpg"
+    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d11-01.jpg",
+    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d11-02.jpg",
+    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d11-03.jpg",
+    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d11-04.jpg",
+    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d11-05.jpg",
+    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d11-06.jpg",
+    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d11-07.jpg",
+    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d11-08.jpg"
    ],
-   "packageUrl": "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v4/line-d11.zip"
+   "packageUrl": "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/line-d11.zip"
   },
   {
    "id": "d12",
@@ -773,7 +871,7 @@
    "firstFrame": 1249,
    "lastFrame": 1290,
    "onScreen": false,
-   "picturesInThisReview": false,
+   "picturesInThisReview": true,
    "words": [
     {
      "word": "Something",
@@ -796,9 +894,14 @@
      "frame": 1278
     }
    ],
-   "audioUrl": "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v4/line-d12.mp3",
-   "contactSheetUrls": [],
-   "packageUrl": null
+   "audioUrl": "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/line-d12.mp3",
+   "contactSheetUrls": [
+    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d12-01.jpg",
+    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d12-02.jpg",
+    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d12-03.jpg",
+    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d12-04.jpg"
+   ],
+   "packageUrl": "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/line-d12.zip"
   },
   {
    "id": "d13",
@@ -809,7 +912,7 @@
    "firstFrame": 1323,
    "lastFrame": 1353,
    "onScreen": false,
-   "picturesInThisReview": false,
+   "picturesInThisReview": true,
    "words": [
     {
      "word": "Stay",
@@ -822,9 +925,13 @@
      "frame": 1337
     }
    ],
-   "audioUrl": "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v4/line-d13.mp3",
-   "contactSheetUrls": [],
-   "packageUrl": null
+   "audioUrl": "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/line-d13.mp3",
+   "contactSheetUrls": [
+    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d13-01.jpg",
+    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d13-02.jpg",
+    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/sheet-line-d13-03.jpg"
+   ],
+   "packageUrl": "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v5/line-d13.zip"
   }
  ],
  "versions": [
@@ -833,6 +940,12 @@
    "label": "character B, 27 Dec",
    "added": "2026-12-27T12:30:25.502Z",
    "url": "https://kristian1414.github.io/kwebworks-review/review/KW-V01/v4/"
+  },
+  {
+   "id": "v5",
+   "label": "all scenes, 27 Dec",
+   "added": "2026-12-27T17:00:18.224Z",
+   "url": "https://kristian1414.github.io/kwebworks-review/review/KW-V01/v5/"
   }
  ]
 }

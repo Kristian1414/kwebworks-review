@@ -10,7 +10,7 @@
   "label": "character B, 27 Dec",
   "note": "Current revision: character B moves his head and body and has a new mouth. Only his four parts are shown. The film has not been rendered yet, so the shop owner and the website scenes are missing. The sound is the finished sound track.",
   "added": "2026-12-27T12:30:25.502Z",
-  "isCurrent": true,
+  "isCurrent": false,
   "notReviewedFrames": [
    [
     0,
@@ -833,6 +833,12 @@
    "label": "character B, 27 Dec",
    "added": "2026-12-27T12:30:25.502Z",
    "url": "https://kristian1414.github.io/kwebworks-review/review/KW-V01/v4/"
+  },
+  {
+   "id": "v5",
+   "label": "all scenes, 27 Dec",
+   "added": "2026-12-27T17:00:18.224Z",
+   "url": "https://kristian1414.github.io/kwebworks-review/review/KW-V01/v5/"
   }
  ]
 }
