@@ -1,0 +1,748 @@
+{
+ "project": "KW-V01",
+ "version": "v4",
+ "fps": 30,
+ "frameNumbering": "frame = floor(seconds x fps); the first frame is 0",
+ "dialogue": [
+  {
+   "id": "d01",
+   "speaker": "Customer (message)",
+   "text": "Hi! Do you have a website? I'd love to see your flowers first.",
+   "start": 1.133,
+   "end": 5.771,
+   "firstFrame": 34,
+   "lastFrame": 173,
+   "onScreen": false,
+   "picturesInThisReview": false,
+   "words": [
+    {
+     "word": "Hi!",
+     "start": 1.163,
+     "frame": 34
+    },
+    {
+     "word": "Do",
+     "start": 2.003,
+     "frame": 60
+    },
+    {
+     "word": "you",
+     "start": 2.508,
+     "frame": 75
+    },
+    {
+     "word": "have",
+     "start": 2.608,
+     "frame": 78
+    },
+    {
+     "word": "a",
+     "start": 2.733,
+     "frame": 82
+    },
+    {
+     "word": "website?",
+     "start": 2.853,
+     "frame": 85
+    },
+    {
+     "word": "I'd",
+     "start": 3.973,
+     "frame": 119
+    },
+    {
+     "word": "love",
+     "start": 4.173,
+     "frame": 125
+    },
+    {
+     "word": "to",
+     "start": 4.398,
+     "frame": 131
+    },
+    {
+     "word": "see",
+     "start": 4.523,
+     "frame": 135
+    },
+    {
+     "word": "your",
+     "start": 4.643,
+     "frame": 139
+    },
+    {
+     "word": "flowers",
+     "start": 4.823,
+     "frame": 144
+    },
+    {
+     "word": "first.",
+     "start": 5.258,
+     "frame": 157
+    }
+   ],
+   "audioUrl": "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v4/line-d01.mp3",
+   "contactSheetUrls": [],
+   "packageUrl": null
+  },
+  {
+   "id": "d02",
+   "speaker": "Shop owner",
+   "text": "Not yet. I wouldn't even know where to start.",
+   "start": 6.033,
+   "end": 9.276,
+   "firstFrame": 181,
+   "lastFrame": 278,
+   "onScreen": true,
+   "picturesInThisReview": false,
+   "words": [
+    {
+     "word": "Not",
+     "start": 6.092,
+     "frame": 182
+    },
+    {
+     "word": "yet.",
+     "start": 6.417,
+     "frame": 192
+    },
+    {
+     "word": "I",
+     "start": 7.578,
+     "frame": 227
+    },
+    {
+     "word": "wouldn't",
+     "start": 7.707,
+     "frame": 231
+    },
+    {
+     "word": "even",
+     "start": 7.977,
+     "frame": 239
+    },
+    {
+     "word": "know",
+     "start": 8.247,
+     "frame": 247
+    },
+    {
+     "word": "where",
+     "start": 8.472,
+     "frame": 254
+    },
+    {
+     "word": "to",
+     "start": 8.617,
+     "frame": 258
+    },
+    {
+     "word": "start.",
+     "start": 8.717,
+     "frame": 261
+    }
+   ],
+   "audioUrl": "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v4/line-d02.mp3",
+   "contactSheetUrls": [],
+   "packageUrl": null
+  },
+  {
+   "id": "d03",
+   "speaker": "Shop owner",
+   "text": "I know flowers. I don't know websites.",
+   "start": 9.533,
+   "end": 12.256,
+   "firstFrame": 286,
+   "lastFrame": 367,
+   "onScreen": true,
+   "picturesInThisReview": false,
+   "words": [
+    {
+     "word": "I",
+     "start": 9.559,
+     "frame": 286
+    },
+    {
+     "word": "know",
+     "start": 9.709,
+     "frame": 291
+    },
+    {
+     "word": "flowers.",
+     "start": 9.919,
+     "frame": 297
+    },
+    {
+     "word": "I",
+     "start": 10.966,
+     "frame": 329
+    },
+    {
+     "word": "don't",
+     "start": 11.054,
+     "frame": 331
+    },
+    {
+     "word": "know",
+     "start": 11.239,
+     "frame": 337
+    },
+    {
+     "word": "websites.",
+     "start": 11.439,
+     "frame": 343
+    }
+   ],
+   "audioUrl": "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v4/line-d03.mp3",
+   "contactSheetUrls": [],
+   "packageUrl": null
+  },
+  {
+   "id": "d04",
+   "speaker": "Character B",
+   "text": "That's okay. Just tell me about your shop.",
+   "start": 13.067,
+   "end": 15.392,
+   "firstFrame": 392,
+   "lastFrame": 461,
+   "onScreen": true,
+   "picturesInThisReview": true,
+   "words": [
+    {
+     "word": "That's",
+     "start": 13.103,
+     "frame": 393
+    },
+    {
+     "word": "okay.",
+     "start": 13.358,
+     "frame": 400
+    },
+    {
+     "word": "Just",
+     "start": 13.929,
+     "frame": 417
+    },
+    {
+     "word": "tell",
+     "start": 14.293,
+     "frame": 428
+    },
+    {
+     "word": "me",
+     "start": 14.533,
+     "frame": 436
+    },
+    {
+     "word": "about",
+     "start": 14.659,
+     "frame": 439
+    },
+    {
+     "word": "your",
+     "start": 14.874,
+     "frame": 446
+    },
+    {
+     "word": "shop.",
+     "start": 15.047,
+     "frame": 451
+    }
+   ],
+   "audioUrl": "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v4/line-d04.mp3",
+   "contactSheetUrls": [
+    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v4/sheet-line-d04-01.jpg",
+    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v4/sheet-line-d04-02.jpg",
+    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v4/sheet-line-d04-03.jpg",
+    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v4/sheet-line-d04-04.jpg",
+    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v4/sheet-line-d04-05.jpg",
+    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v4/sheet-line-d04-06.jpg"
+   ],
+   "packageUrl": "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v4/line-d04.zip"
+  },
+  {
+   "id": "d05",
+   "speaker": "Shop owner",
+   "text": "I want more people to find my flowers online.",
+   "start": 16.233,
+   "end": 18.752,
+   "firstFrame": 487,
+   "lastFrame": 562,
+   "onScreen": true,
+   "picturesInThisReview": false,
+   "words": [
+    {
+     "word": "I",
+     "start": 16.271,
+     "frame": 488
+    },
+    {
+     "word": "want",
+     "start": 16.393,
+     "frame": 491
+    },
+    {
+     "word": "more",
+     "start": 16.611,
+     "frame": 498
+    },
+    {
+     "word": "people",
+     "start": 16.841,
+     "frame": 505
+    },
+    {
+     "word": "to",
+     "start": 17.186,
+     "frame": 515
+    },
+    {
+     "word": "find",
+     "start": 17.311,
+     "frame": 519
+    },
+    {
+     "word": "my",
+     "start": 17.526,
+     "frame": 525
+    },
+    {
+     "word": "flowers",
+     "start": 17.716,
+     "frame": 531
+    },
+    {
+     "word": "online.",
+     "start": 18.136,
+     "frame": 544
+    }
+   ],
+   "audioUrl": "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v4/line-d05.mp3",
+   "contactSheetUrls": [],
+   "packageUrl": null
+  },
+  {
+   "id": "d06",
+   "speaker": "Character B",
+   "text": "Then let's build you a website. We'll plan it together, so it fits your shop.",
+   "start": 19.133,
+   "end": 22.855,
+   "firstFrame": 574,
+   "lastFrame": 685,
+   "onScreen": true,
+   "picturesInThisReview": true,
+   "words": [
+    {
+     "word": "Then",
+     "start": 19.133,
+     "frame": 574
+    },
+    {
+     "word": "let's",
+     "start": 19.324,
+     "frame": 579
+    },
+    {
+     "word": "build",
+     "start": 19.563,
+     "frame": 586
+    },
+    {
+     "word": "you",
+     "start": 19.759,
+     "frame": 592
+    },
+    {
+     "word": "a",
+     "start": 19.874,
+     "frame": 596
+    },
+    {
+     "word": "website.",
+     "start": 19.974,
+     "frame": 599
+    },
+    {
+     "word": "We'll",
+     "start": 20.694,
+     "frame": 620
+    },
+    {
+     "word": "plan",
+     "start": 20.894,
+     "frame": 626
+    },
+    {
+     "word": "it",
+     "start": 21.139,
+     "frame": 634
+    },
+    {
+     "word": "together,",
+     "start": 21.244,
+     "frame": 637
+    },
+    {
+     "word": "so",
+     "start": 21.765,
+     "frame": 652
+    },
+    {
+     "word": "it",
+     "start": 21.909,
+     "frame": 657
+    },
+    {
+     "word": "fits",
+     "start": 22.089,
+     "frame": 662
+    },
+    {
+     "word": "your",
+     "start": 22.359,
+     "frame": 670
+    },
+    {
+     "word": "shop.",
+     "start": 22.543,
+     "frame": 676
+    }
+   ],
+   "audioUrl": "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v4/line-d06.mp3",
+   "contactSheetUrls": [
+    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v4/sheet-line-d06-01.jpg",
+    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v4/sheet-line-d06-02.jpg",
+    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v4/sheet-line-d06-03.jpg",
+    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v4/sheet-line-d06-04.jpg",
+    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v4/sheet-line-d06-05.jpg",
+    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v4/sheet-line-d06-06.jpg",
+    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v4/sheet-line-d06-07.jpg",
+    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v4/sheet-line-d06-08.jpg",
+    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v4/sheet-line-d06-09.jpg",
+    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v4/sheet-line-d06-10.jpg"
+   ],
+   "packageUrl": "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v4/line-d06.zip"
+  },
+  {
+   "id": "d07",
+   "speaker": "Character B",
+   "text": "First, I design it.",
+   "start": 25.033,
+   "end": 26.378,
+   "firstFrame": 751,
+   "lastFrame": 791,
+   "onScreen": true,
+   "picturesInThisReview": true,
+   "words": [
+    {
+     "word": "First,",
+     "start": 25.043,
+     "frame": 751
+    },
+    {
+     "word": "I",
+     "start": 25.568,
+     "frame": 767
+    },
+    {
+     "word": "design",
+     "start": 25.728,
+     "frame": 771
+    },
+    {
+     "word": "it.",
+     "start": 26.203,
+     "frame": 786
+    }
+   ],
+   "audioUrl": "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v4/line-d07.mp3",
+   "contactSheetUrls": [
+    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v4/sheet-line-d07-01.jpg",
+    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v4/sheet-line-d07-02.jpg",
+    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v4/sheet-line-d07-03.jpg",
+    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v4/sheet-line-d07-04.jpg"
+   ],
+   "packageUrl": "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v4/line-d07.zip"
+  },
+  {
+   "id": "d08",
+   "speaker": "Character B",
+   "text": "Then, I build it.",
+   "start": 28.5,
+   "end": 29.907,
+   "firstFrame": 855,
+   "lastFrame": 897,
+   "onScreen": false,
+   "picturesInThisReview": false,
+   "words": [
+    {
+     "word": "Then,",
+     "start": 28.595,
+     "frame": 857
+    },
+    {
+     "word": "I",
+     "start": 29.115,
+     "frame": 873
+    },
+    {
+     "word": "build",
+     "start": 29.345,
+     "frame": 880
+    },
+    {
+     "word": "it.",
+     "start": 29.71,
+     "frame": 891
+    }
+   ],
+   "audioUrl": "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v4/line-d08.mp3",
+   "contactSheetUrls": [],
+   "packageUrl": null
+  },
+  {
+   "id": "d09",
+   "speaker": "Character B",
+   "text": "And I test it, until it's ready.",
+   "start": 30.5,
+   "end": 32.418,
+   "firstFrame": 915,
+   "lastFrame": 972,
+   "onScreen": false,
+   "picturesInThisReview": false,
+   "words": [
+    {
+     "word": "And",
+     "start": 30.547,
+     "frame": 916
+    },
+    {
+     "word": "I",
+     "start": 30.722,
+     "frame": 921
+    },
+    {
+     "word": "test",
+     "start": 30.907,
+     "frame": 927
+    },
+    {
+     "word": "it,",
+     "start": 31.297,
+     "frame": 938
+    },
+    {
+     "word": "until",
+     "start": 31.522,
+     "frame": 945
+    },
+    {
+     "word": "it's",
+     "start": 31.882,
+     "frame": 956
+    },
+    {
+     "word": "ready.",
+     "start": 32.067,
+     "frame": 962
+    }
+   ],
+   "audioUrl": "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v4/line-d09.mp3",
+   "contactSheetUrls": [],
+   "packageUrl": null
+  },
+  {
+   "id": "d10",
+   "speaker": "Shop owner",
+   "text": "Yes, we do! Come and have a look.",
+   "start": 33.633,
+   "end": 36.184,
+   "firstFrame": 1009,
+   "lastFrame": 1085,
+   "onScreen": true,
+   "picturesInThisReview": false,
+   "words": [
+    {
+     "word": "Yes,",
+     "start": 33.726,
+     "frame": 1011
+    },
+    {
+     "word": "we",
+     "start": 34.156,
+     "frame": 1024
+    },
+    {
+     "word": "do!",
+     "start": 34.291,
+     "frame": 1028
+    },
+    {
+     "word": "Come",
+     "start": 35.171,
+     "frame": 1055
+    },
+    {
+     "word": "and",
+     "start": 35.351,
+     "frame": 1060
+    },
+    {
+     "word": "have",
+     "start": 35.516,
+     "frame": 1065
+    },
+    {
+     "word": "a",
+     "start": 35.666,
+     "frame": 1070
+    },
+    {
+     "word": "look.",
+     "start": 35.741,
+     "frame": 1072
+    }
+   ],
+   "audioUrl": "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v4/line-d10.mp3",
+   "contactSheetUrls": [],
+   "packageUrl": null
+  },
+  {
+   "id": "d11",
+   "speaker": "Character B",
+   "text": "You do great work. Let's help more people find it.",
+   "start": 37.1,
+   "end": 39.937,
+   "firstFrame": 1113,
+   "lastFrame": 1198,
+   "onScreen": true,
+   "picturesInThisReview": true,
+   "words": [
+    {
+     "word": "You",
+     "start": 37.124,
+     "frame": 1113
+    },
+    {
+     "word": "do",
+     "start": 37.274,
+     "frame": 1118
+    },
+    {
+     "word": "great",
+     "start": 37.449,
+     "frame": 1123
+    },
+    {
+     "word": "work.",
+     "start": 37.769,
+     "frame": 1133
+    },
+    {
+     "word": "Let's",
+     "start": 38.349,
+     "frame": 1150
+    },
+    {
+     "word": "help",
+     "start": 38.539,
+     "frame": 1156
+    },
+    {
+     "word": "more",
+     "start": 38.784,
+     "frame": 1163
+    },
+    {
+     "word": "people",
+     "start": 38.989,
+     "frame": 1169
+    },
+    {
+     "word": "find",
+     "start": 39.32,
+     "frame": 1179
+    },
+    {
+     "word": "it.",
+     "start": 39.779,
+     "frame": 1193
+    }
+   ],
+   "audioUrl": "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v4/line-d11.mp3",
+   "contactSheetUrls": [
+    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v4/sheet-line-d11-01.jpg",
+    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v4/sheet-line-d11-02.jpg",
+    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v4/sheet-line-d11-03.jpg",
+    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v4/sheet-line-d11-04.jpg",
+    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v4/sheet-line-d11-05.jpg",
+    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v4/sheet-line-d11-06.jpg",
+    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v4/sheet-line-d11-07.jpg",
+    "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v4/sheet-line-d11-08.jpg"
+   ],
+   "packageUrl": "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v4/line-d11.zip"
+  },
+  {
+   "id": "d12",
+   "speaker": "Character B",
+   "text": "Something great is coming.",
+   "start": 41.633,
+   "end": 43.01,
+   "firstFrame": 1249,
+   "lastFrame": 1290,
+   "onScreen": false,
+   "picturesInThisReview": false,
+   "words": [
+    {
+     "word": "Something",
+     "start": 41.723,
+     "frame": 1251
+    },
+    {
+     "word": "great",
+     "start": 42.163,
+     "frame": 1264
+    },
+    {
+     "word": "is",
+     "start": 42.498,
+     "frame": 1274
+    },
+    {
+     "word": "coming.",
+     "start": 42.613,
+     "frame": 1278
+    }
+   ],
+   "audioUrl": "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v4/line-d12.mp3",
+   "contactSheetUrls": [],
+   "packageUrl": null
+  },
+  {
+   "id": "d13",
+   "speaker": "Character B",
+   "text": "Stay tuned.",
+   "start": 44.1,
+   "end": 45.114,
+   "firstFrame": 1323,
+   "lastFrame": 1353,
+   "onScreen": false,
+   "picturesInThisReview": false,
+   "words": [
+    {
+     "word": "Stay",
+     "start": 44.233,
+     "frame": 1327
+    },
+    {
+     "word": "tuned.",
+     "start": 44.598,
+     "frame": 1337
+    }
+   ],
+   "audioUrl": "https://kristian1414.github.io/kwebworks-review/media/KW-V01/v4/line-d13.mp3",
+   "contactSheetUrls": [],
+   "packageUrl": null
+  }
+ ]
+}

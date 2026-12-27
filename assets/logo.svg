@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="512" height="512">
+  <title>K.Webworks symbol (for light backgrounds)</title>
+  <g transform="translate(-5.5 0)">
+    <g fill="none" stroke="#0B1622" stroke-width="14" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M30 22 V106"/>
+      <path d="M90 22 L56 64 L90 106"/>
+    </g>
+    <rect x="100" y="97" width="16" height="16" rx="4" fill="#3D6BF0"/>
+  </g>
+</svg>
